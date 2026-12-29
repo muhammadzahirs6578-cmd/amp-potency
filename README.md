@@ -1,1 +1,3 @@
-# amp-potency
+# AMP Potency Project
+
+## Setup
