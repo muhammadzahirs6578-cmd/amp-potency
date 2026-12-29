@@ -1,0 +1,13 @@
+Unnamed: 0
+bacterium
+modifications
+sequence
+strain
+unit
+url_source
+value
+is_modified
+has_unusual_modification
+has_cterminal_amidation
+datasource_has_modifications
+database
