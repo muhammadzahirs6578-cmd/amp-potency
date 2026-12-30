@@ -1,4 +1,3 @@
-python
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
 
 
@@ -17,4 +16,4 @@ def ugml_to_uM(ugml, seq):
 
     (µg/ml) ÷ (µg/µmol) = µmol/ml = mmol/L, and × 1000 gives µmol/L = µM.
     """
-    return ugml / mw(seq) * 100
+    return ugml / mw(seq) * 1000
