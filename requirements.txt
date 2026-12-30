@@ -1,0 +1,10 @@
+# Phase 2 runs on a normal laptop. No GPU is needed.
+# Install with:  python -m pip install -r requirements.txt
+biopython>=1.81      # ProteinAnalysis (molecular weight) and BLOSUM62
+PyYAML>=6.0          # reads config/seeds.yaml
+matplotlib>=3.7      # draws figures/phase2_overview.png
+requests>=2.31       # only needed to re-run src/pull_dbaasp.py
+
+# Phase 3 adds these, and they are installed inside Google Colab, not here:
+#   fair-esm==2.0.0
+#   torch==2.14.1+cu130   (Colab supplies its own CUDA build)
