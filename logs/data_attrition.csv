@@ -1,5 +1,5 @@
 date,stage,source,rows_in,rows_out,rows_dropped,notes
-2026-12-29,raw_download,dbaasp_ecoli.json,2217,2217,0,API pull filtered by targetSpecies=Escherichia coli (peptide records)
+2026-12-29,raw_download,dbaasp_ecoli.json,4931,4931,0,4931 E. coli MIC measurements nested in 2217 peptide records; API pull filtered by targetSpecies=Escherichia coli
 2026-12-29,raw_download,grampa.csv,51345,51345,0,Full GRAMPA dataset before E. coli filtering
 2026-12-29,raw_download,eippred_train.csv,3143,3143,0,EIPpred training split with eippred_split=train
 2026-12-29,raw_download,eippred_val.csv,786,786,0,EIPpred validation split with eippred_split=val
