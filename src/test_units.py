@@ -1,4 +1,3 @@
-python
 from units import mw, ugml_to_uM
 
 # Magainin-2, one of your six atlas peptides.
