@@ -7,3 +7,4 @@ date,stage,source,rows_in,rows_out,rows_dropped,notes
 2026-12-30,phase2_clean,grampa.csv,9150,7635,1515,"E. coli exact match, four allowed terminus patterns, length 5-50"
 2026-12-30,phase2_clean,eippred_train+val.csv,3929,3884,45,"standard residues, length 5-50; termini unknown so excluded from pairs"
 2026-12-30,phase2_merge,three cleaned tables,14899,9737,5162,2687 cross-source duplicate measurements removed; median taken per peptide; 1575 peptides repeat-measured
+2026-12-30,phase2_pairs,mic_clean.csv,5853,2246,3607,"unordered pairs, 1-2 substitutions, BLOSUM62 similarity >= 0.9, matching termini; written to data/processed/pairs.csv in both orders"
