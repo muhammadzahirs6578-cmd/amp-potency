@@ -1,9 +1,5 @@
-from Bio.SeqUtils.ProtParam import ProteinAnalysis
+python
+# Physicochemical features for the Day 5 baseline (net charge, GRAVY,
+# hydrophobic moment, helicity). Not written yet.
 
 
-def mw(seq):
-    return ProteinAnalysis(seq).molecular_weight()
-
-
-def ugml_to_uM(ugml, seq):
-    return ugml / mw(seq) * 1000
