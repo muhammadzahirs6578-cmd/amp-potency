@@ -1,1 +1,1 @@
-Slot [N] raw records pulled before filtering: 57,491 (DBAASP 2,217 + GRAMPA 51,345 + EIPpred train 3,143 + EIPpred val 786). Sources overlap, so this is not a unique-peptide count.
+Slot [N] raw measurements pulled before filtering: 60,205 - DBAASP 4,931 E. coli measurements from 2,217 peptide records, plus GRAMPA 51,345, plus EIPpred train 3,143, plus EIPpred val 786. Sources overlap, so this is not a unique-peptide count.
