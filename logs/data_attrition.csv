@@ -3,3 +3,4 @@ date,stage,source,rows_in,rows_out,rows_dropped,notes
 2026-12-29,raw_download,grampa.csv,51345,51345,0,Full GRAMPA dataset before E. coli filtering
 2026-12-29,raw_download,eippred_train.csv,3143,3143,0,EIPpred training split with eippred_split=train
 2026-12-29,raw_download,eippred_val.csv,786,786,0,EIPpred validation split with eippred_split=val
+2026-12-30,phase2_clean,dbaasp_ecoli.json,4880,3380,1500,"MIC only, known unit, standard residues, length 5-50, no unusual amino acids"
