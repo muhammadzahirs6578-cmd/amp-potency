@@ -5,3 +5,4 @@ date,stage,source,rows_in,rows_out,rows_dropped,notes
 2026-12-29,raw_download,eippred_val.csv,786,786,0,EIPpred validation split with eippred_split=val
 2026-12-30,phase2_clean,dbaasp_ecoli.json,4880,3380,1500,"MIC only, known unit, standard residues, length 5-50, no unusual amino acids"
 2026-12-30,phase2_clean,grampa.csv,9150,7635,1515,"E. coli exact match, four allowed terminus patterns, length 5-50"
+2026-12-30,phase2_clean,eippred_train+val.csv,3929,3884,45,"standard residues, length 5-50; termini unknown so excluded from pairs"
