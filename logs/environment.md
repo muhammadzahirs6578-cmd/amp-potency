@@ -13,4 +13,4 @@ torchtune==0.6.1
 torchvision==0.29.1+cu130
 
 
-Drive checkpoint survived restart: yes, <12-29-2026>
+Drive checkpoint survived restart: yes, 2026-12-29
