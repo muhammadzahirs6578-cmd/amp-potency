@@ -1,0 +1,11 @@
+# Phase 3 runs in Google Colab on a free T4 graphics card, not on the laptop.
+# Install inside a Colab cell with:
+#     !pip install -q -r requirements-colab.txt
+fair-esm==2.0.0      # the ESM-2 protein language model, pinned to Phase 1's version
+biopython>=1.81      # src/make_splits.py and src/units.py
+PyYAML>=6.0          # reads config/seeds.yaml
+
+# torch is deliberately NOT listed. Colab supplies its own CUDA build, and
+# logs/environment.md records torch 2.14.1+cu130 working on a Tesla T4 in
+# Phase 1. Running `pip install torch` in Colab can replace that build with a
+# plain CPU one, and training then runs about 20 times slower with no error.
