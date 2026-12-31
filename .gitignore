@@ -1,3 +1,6 @@
 .venv/
 .DS_Store
 __pycache__/
+
+# Model checkpoints are hundreds of megabytes. They live on Google Drive.
+*.pt
