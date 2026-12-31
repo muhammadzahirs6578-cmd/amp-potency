@@ -1,0 +1,34 @@
+leakage check, 2026-12-31
+manifest: splits/split_manifest.json
+
+[clustered_split]
+  train pairs  1572  peptides  1395  clusters  218  groups  138
+  val   pairs   337  peptides   143  clusters   28  groups   27
+  test  pairs   337  peptides   190  clusters   32  groups   28
+  every pair placed exactly once: True (2246 of 2246)
+  train vs test  shared peptide: 0
+  train vs test  shared cluster: 0
+  train vs test  shared group  : 0
+  train vs val   shared peptide: 0
+  train vs val   shared cluster: 0
+  train vs val   shared group  : 0
+  val   vs test  shared peptide: 0
+  val   vs test  shared cluster: 0
+  val   vs test  shared group  : 0
+
+[random_split]
+  train pairs  1572  peptides  1449  clusters  254  groups  172
+  val   pairs   337  peptides   491  clusters  131  groups   86
+  test  pairs   337  peptides   513  clusters  139  groups   81
+  every pair placed exactly once: True (2246 of 2246)
+  train vs test  shared peptide: 356  (leak by design, this is the comparison split)
+  train vs test  shared cluster: 125  (leak by design, this is the comparison split)
+  train vs test  shared group  : 69  (leak by design, this is the comparison split)
+  train vs val   shared peptide: 346  (leak by design, this is the comparison split)
+  train vs val   shared cluster: 118  (leak by design, this is the comparison split)
+  train vs val   shared group  : 74  (leak by design, this is the comparison split)
+  val   vs test  shared peptide: 164  (leak by design, this is the comparison split)
+  val   vs test  shared cluster: 90  (leak by design, this is the comparison split)
+  val   vs test  shared group  : 50  (leak by design, this is the comparison split)
+
+FAIL count (clustered split overlaps that must be zero): 0
