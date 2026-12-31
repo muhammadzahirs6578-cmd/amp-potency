@@ -1,3 +1,7 @@
+# AMP Potency Project
+
+This project predicts how a single amino acid substitution changes the potency of an antimicrobial peptide against *E. coli*, trained directly on the difference in potency between close analogs rather than on absolute MIC values.
+
 ## Setup
 
 Phase 1 and Phase 2 need no graphics card. Python 3.9 or newer is enough.
