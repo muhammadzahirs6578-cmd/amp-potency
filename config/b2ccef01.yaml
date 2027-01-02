@@ -1,0 +1,9 @@
+batch_size: 8
+encoder: esm2_t12_35M_UR50D
+epochs: 40
+frozen_layers: 8
+lr: 0.0003
+model: delta
+overfit: 16
+seed: 42
+split: clustered

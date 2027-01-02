@@ -1,0 +1,6 @@
+run_id,model,split,seed,config_hash,epochs,train_loss,val_loss,wall_time_s,checkpoint_path,ckpt_mb,ckpt_sha256_8
+delta_clustered_1f8c7703,delta,clustered,42,1f8c7703,6,0.020209,0.42624,187.4,/content/drive/MyDrive/amp/models/delta_clustered/last.pt,227.2,536abecd
+abs_clustered_c4d291b7,abs,clustered,42,c4d291b7,6,0.117838,0.514791,52.8,/content/drive/MyDrive/amp/models/abs_clustered/last.pt,224.3,a2f22e60
+delta_random_cd8be65b,delta,random,42,cd8be65b,6,0.020683,0.102824,202.5,/content/drive/MyDrive/amp/models/delta_random/last.pt,227.2,d77b6db1
+abs_random_ea2547d7,abs,random,42,ea2547d7,6,0.130618,0.208419,78.5,/content/drive/MyDrive/amp/models/abs_random/last.pt,224.3,dc0b406c
+delta_clustered_fb0eca8a,delta,clustered,42,fb0eca8a,7,0.018838,0.388649,32.2,/content/drive/MyDrive/amp/models/delta_resume_test/last.pt,227.2,6d0fb9ed

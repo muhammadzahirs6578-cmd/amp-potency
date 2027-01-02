@@ -1,0 +1,9 @@
+model check on /content/drive/MyDrive/amp/models/delta_clustered/best.pt
+config hash: 1f8c7703
+epochs completed: 3
+
+encoder objects inside the model: 1 (must be 1)
+parameters: 33,870,547 total, 11,454,273 trainable, 22,416,274 frozen
+optimizer state saved: True (70 tensors)
+antisymmetry on 100 pairs: mean |f(a,b) + f(b,a)| = 0.0474  (label spread for scale: std of true deltas = 0.5895)
+prediction spread: std = 0.3142 (must be above 0.01, or the model learned a constant)
